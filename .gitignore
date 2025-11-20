@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+*.checkpoint.ipynb
+
+# OS
+.DS_Store
+
+# Data
+spam.csv
+*.csv
+*.tsv
+*.xlsx
