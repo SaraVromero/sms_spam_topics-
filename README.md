@@ -23,4 +23,4 @@ python -m nltk.downloader punkt stopwords wordnet omw-1.4   # opcional si usará
 3. (En Colab) ejecuta la celda de instalación para NLTK + gensim.
 
 ## Entregable del curso
-- URL de este repositorio en GitHub.
+- Se envia el URL de este repositorio de GitHub.
